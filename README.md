@@ -2,34 +2,56 @@
 
 #Project Overview
 
-This project was developed by Group 26 for DCIT208.
+This project was developed by Group 26 for DCIT208.  
 
-Team Members
-#Enoch Selasie Cudjoe
-#Abiwu Nutifafa Kelvin
-#Gaddiel Donald Affadzi
-#Francis Salim Anderson
-#Christodia Akonobea N.A Obeng
-#Sowah Amos Nii Kpobi
+## Team Members
+Enoch Selasie Cudjoe  
 
+Abiwu Nutifafa Kelvin  
 
-#Technologies
-#Java
-#Git
-#GitHub
-#Figma
-#Google drive 
-#WhatsApp
+Gaddiel Donald Affadzi  
+
+Francis Salim Anderson  
+
+Christodia Akonobea N.A Obeng  
+
+Sowah Amos Nii Kpobi  
 
 
-Repository Structure
-src/ - Java source code
-docs/ - Project documentation
-test/ - Test files
+
+## Technologies  
+
+Java  
+
+Git  
+
+GitHub  
+
+Figma  
+
+Google drive  
+
+WhatsApp  
 
 
-Workflow
-Create a feature branch from develop.
-Make changes on your feature branch.
-Push your branch to GitHub.
-Create a Pull Request to merge into develop.
+
+## Repository Structure  
+
+src/ - Java source code  
+
+docs/ - Project documentation  
+
+test/ - Test files  
+
+
+
+## Workflow  
+
+Create a feature branch from develop.  
+
+Make changes on your feature branch.  
+
+Push your branch to GitHub.  
+
+Create a Pull Request to merge into develop.  
+
