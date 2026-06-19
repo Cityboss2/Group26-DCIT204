@@ -1,25 +1,25 @@
 # Group26-DCIT208
 
-Project Overview
+#Project Overview
 
 This project was developed by Group 26 for DCIT208.
 
 Team Members
-Enoch Selasie Cudjoe
-Abiwu Nutifafa Kelvin
-Gaddiel Donald Affadzi
-Francis Salim Anderson
-Christodia Akonobea N.A Obeng
-Sowah Amos Nii Kpobi
+#Enoch Selasie Cudjoe
+#Abiwu Nutifafa Kelvin
+#Gaddiel Donald Affadzi
+#Francis Salim Anderson
+#Christodia Akonobea N.A Obeng
+#Sowah Amos Nii Kpobi
 
 
-Technologies
-Java
-Git
-GitHub
-Figma
-Google drive 
-WhatsApp
+#Technologies
+#Java
+#Git
+#GitHub
+#Figma
+#Google drive 
+#WhatsApp
 
 
 Repository Structure
